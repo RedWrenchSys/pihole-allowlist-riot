@@ -1,6 +1,5 @@
 # Pi-hole allowlist for Riot Games / League of Legends
 # Covers: Riot Client Services, League Client/UX, League of Legends (game), Riot Vanguard
-# Note: Pi-hole filters DNS domains (not .exe paths). Add these domains to your Pi-hole allowlist.
 # Apply via CLI: pihole -w <domain>  OR import via Pi-hole Admin > Domains > Allowlist
 
 # --- Authentication / account / entitlements ---

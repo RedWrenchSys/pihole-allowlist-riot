@@ -1,0 +1,75 @@
+# Pi-hole allowlist for Riot Games / League of Legends
+# Covers: Riot Client Services, League Client/UX, League of Legends (game), Riot Vanguard
+# Note: Pi-hole filters DNS domains (not .exe paths). Add these domains to your Pi-hole allowlist.
+# Apply via CLI: pihole -w <domain>  OR import via Pi-hole Admin > Domains > Allowlist
+
+# --- Authentication / account / entitlements ---
+auth.riotgames.com
+authenticate.riotgames.com
+entitlements.auth.riotgames.com
+login.riotgames.com
+signup-api.riotgames.com
+id.riotgames.com
+account.riotgames.com
+clientconfig.rpg.riotgames.com
+playerpreferences.riotgames.com
+edge.rgl.pmc.riotgames.com
+
+# --- Riot Client updates / patching ---
+riot-client.secure.dyn.riotcdn.net
+riot-client.dyn.riotcdn.net
+ks-foundation.secure.dyn.riotcdn.net
+bacon.secure.dyn.riotcdn.net
+bacon.dyn.riotcdn.net
+ritoplus.secure.dyn.riotcdn.net
+
+# --- League of Legends client / game patching & content ---
+lol.secure.dyn.riotcdn.net
+lol.dyn.riotcdn.net
+lolstatic-a.akamaihd.net
+l3cdn.riotgames.com
+worldwide.l3cdn.riotgames.com
+na.l3cdn.riotgames.com
+euw.l3cdn.riotgames.com
+eune.l3cdn.riotgames.com
+br.l3cdn.riotgames.com
+lan.l3cdn.riotgames.com
+las.l3cdn.riotgames.com
+oce.l3cdn.riotgames.com
+ru.l3cdn.riotgames.com
+tr.l3cdn.riotgames.com
+jp.l3cdn.riotgames.com
+kr.l3cdn.riotgames.com
+ph2.l3cdn.riotgames.com
+sg2.l3cdn.riotgames.com
+th2.l3cdn.riotgames.com
+tw2.l3cdn.riotgames.com
+vn2.l3cdn.riotgames.com
+pbe.l3cdn.riotgames.com
+
+# --- Player platform / session (common shards) ---
+usw2-red.pp.sgp.pvp.net
+euc1-red.pp.sgp.pvp.net
+apse1-red.pp.sgp.pvp.net
+eun1-red.pp.sgp.pvp.net
+euw1-red.pp.sgp.pvp.net
+br1-red.pp.sgp.pvp.net
+jp1-red.pp.sgp.pvp.net
+kr-red.pp.sgp.pvp.net
+la1-red.pp.sgp.pvp.net
+la2-red.pp.sgp.pvp.net
+na1-red.pp.sgp.pvp.net
+oc1-red.pp.sgp.pvp.net
+tr1-red.pp.sgp.pvp.net
+ru-red.pp.sgp.pvp.net
+pbe1-red.pp.sgp.pvp.net
+
+# --- Vanguard / anti-cheat & security ---
+vanguard.riotgames.com
+pdx2collector.rtp.service.riotgames.com
+
+# --- Service status / support (optional but useful) ---
+status.riotgames.com
+support-leagueoflegends.riotgames.com
+support.riotgames.com
+www.riotgames.com
